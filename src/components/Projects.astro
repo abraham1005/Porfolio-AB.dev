@@ -1,0 +1,215 @@
+---
+import HTMLIcon from "./icons/Html.astro";
+import CSSIcon from "./icons/Css.astro";
+import JSIcon from "./icons/Js.astro";
+import BootstrapIcon from "./icons/Bootstrap.astro";
+import MySQLIcon from "./icons/Mysql.astro";
+import PythonIcon from "./icons/Python.astro";
+import JQueryIcon from "./icons/Jquery.astro";
+import DjangoIcon from "./icons/Django.astro";
+import FlaskIcon from "./icons/Flask.astro";
+import SqlServerIcon from "./icons/SqlServer.astro";
+import OracleIcon from "./icons/Oracle.astro";
+import AstroIcon from "./icons/LogoAstro.astro";
+import MathlabIcon from "./icons/Mathlab.astro";
+import AdobeIcons from "./icons/AdobeAudition.astro";
+import Tailwind from "./icons/Tailwind.astro";
+import SocialPill from "../components/SocialPill.astro";
+
+const TAGS = {
+    HTML: {
+        name: "HTML",
+        class: "bg-orange text-black",
+        icon: HTMLIcon,
+    },
+    CSS: {
+        name: "CSS",
+        class: "bg-blue text-white",
+        icon: CSSIcon,
+    },
+    JS: {
+        name: "JavaScript",
+        class: "bg-yellow text-black",
+        icon: JSIcon,
+    },
+    Bootstrap: {
+        name: "Bootstrap",
+        class: "bg-purple text-white",
+        icon: BootstrapIcon,
+    },
+    MYSQL: {
+        name: "MySQL",
+        class: "bg-blue text-white",
+        icon: MySQLIcon,
+    },
+    Python: {
+        name: "Python",
+        class: "bg-yellow text-black",
+        icon: PythonIcon,
+    },
+    Django: {
+        name: "Django",
+        class: "bg-green text-white",
+        icon: DjangoIcon,
+    },
+    JQuery: {
+        name: "JQuery",
+        class: "bg-blue text-white",
+        icon: JQueryIcon,
+    },
+    Flask: {
+        name: "Flask",
+        class: "bg-green text-white",
+        icon: FlaskIcon,
+    },
+    SqlServer: {
+        name: "SQL Server",
+        class: "bg-blue text-white",
+        icon: SqlServerIcon,
+    },
+    Oracle: {
+        name: "Oracle",
+        class: "bg-red text-white",
+        icon: OracleIcon,
+    },
+    AstroIcon: {
+        name: "Astro",
+        class: "text-white",
+        icon: AstroIcon,
+    },
+    Mathlab: {
+        name: "Mathlab",
+        class: "bg-yellow text-black",
+        icon: MathlabIcon,
+    },
+    AdobeAudition: {
+        name: "Adobe Audition",
+        class: "bg-blue text-white",
+        icon: AdobeIcons,
+    },
+    Tailwind: {
+        name: "Tailwind",
+        class: "bg-blue text-white",
+        icon: Tailwind,
+    },
+};
+const PROJECTS = [
+{
+        title: "Consultas CICE",
+        description:
+            `Este sistema consultas web diseñado específicamente para el área de Clasificación de Empresas del IMSS. Este sistema optimiza la gestión y facilita el acceso a información clave, permitiendo realizar consultas ágiles y precisas en temas relacionados con la clasificación empresarial, mejorando las operaciones y la toma de decisiones.`,
+        link: "#",
+        github: "#",
+        image: "/projects/proyectoCICE.webp",
+        tags: [
+            TAGS.Python,
+            TAGS.Flask,
+            TAGS.SqlServer,
+            TAGS.Oracle,
+            TAGS.MYSQL,
+            TAGS.Bootstrap,
+            TAGS.JQuery,
+            TAGS.JS,
+            TAGS.HTML,
+            TAGS.CSS,
+        ],
+    },
+    {
+        title: "CarShop",
+        description:
+            "Este sistema personalizado que impulsa la operación de un negocio familiar, con funcionalidades clave para agregar, editar, eliminar y visualizar información detallada de los vehículos. Este sistema optimiza el control y la administración del inventario automotriz, mejorando la eficiencia y organización del negocio.",
+        link: "#",
+        github: "#",
+        image: "/projects/proyectoAutos.webp",
+        tags: [
+            TAGS.Python,
+            TAGS.Django,
+            TAGS.MYSQL,
+            TAGS.Bootstrap,
+            TAGS.JQuery,
+            TAGS.JS,
+            TAGS.HTML,
+            TAGS.CSS,
+        ],
+    },
+    {
+        title: "Verificacion de Integridad en Audio Digital",
+        description:
+            "El sistema garantiza la integridad de los audios digitales mediante la extracción de características cepstrales clave, las cuales se almacenan en un hash perceptual. Este enfoque permite detectar con precisión si un audio ha sido alterado, ya sea de forma intencionada o no intencionada, asegurando la autenticidad y confiabilidad del contenido auditivo.",
+        link: "#",
+        github: "https://github.com/abraham1005/Verificacion-de-audio/tree/main/Sistema_Verificacion.mlapp",
+        image: "/projects/proyectoVerificacion.png",
+        tags: [TAGS.Python, TAGS.Mathlab, TAGS.AdobeAudition],
+    },
+    {
+        title: "BlogDelDev",
+        description:
+            "Este proyecto es un blog pensado para los apasionados de la tecnología, manteniendose al día con las ultimas tendencias en IA, datos de curiosidad y otros temas de vanguardia. Se publican cursos, tips y información de relevancia en el mundo de la tecnología.",
+        link: "https://dazzling-lollipop-727033.netlify.app",
+        github: "https://github.com/abraham1005/BlogDelDev",
+        image: "/projects/proyecto1.webp",
+        tags: [TAGS.HTML, TAGS.CSS],
+    },
+    {
+        title: "Shop",
+        description:
+            "Este proyecto se centra en el desarrollo de una tienda en línea diseñada para la venta de merchandising, ofreciendo a los usuarios una experiencia de compra atractiva. Además, el sitio integra secciones informativas que refuerzan la confianza del cliente, explicando los beneficios de comprar en esta tienda.",
+        link: "https://extraordinary-lolly-57a6f1.netlify.app",
+        github: "https://github.com/abraham1005/Store",
+        image: "/projects/proyectoShop.png",
+        tags: [TAGS.HTML, TAGS.CSS],
+    },
+    {
+        title: "Profolio",
+        description:
+            "Este proyecto fue diseñado para destacar de manera profesional y visualmente atractiva mis habilidades, logros, proyectos y experiencias. El objetivo principal fue crear una herramienta efectiva que permita a los usuarios conocer más sobre mí, a través de una presentación organizada, impactante y fácil de explorar.",
+        link: "#",
+        github: "#",
+        image: "/projects/proyectoPorfolio.webp",
+        tags: [TAGS.HTML, TAGS.CSS, TAGS.JS, TAGS.AstroIcon, TAGS.Tailwind],
+    },
+    
+];
+---
+
+<div class="grid grid-cols-1 gap-6">
+    {
+        PROJECTS.map(({ title, description, tags, image, link, github }) => (
+            <article
+                class={`p-4 border rounded-lg shadow-md
+        transition-transform transform hover:scale-105 hover:shadow-lg hover:cursor-pointer`}
+            >
+                <h3 class="text-2xl font-semibold text-green-700 mb-2 pt-[0.5rem]">
+                    {title}
+                </h3>
+                <p class="text-lg mb-4 text-pretty">{description}</p>
+                <ul class="flex flex-wrap gap-2">
+                    {tags.map((tag) => (
+                        <li class="max-w-full">
+                            <span
+                                class={`flex gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2`}
+                            >
+                                <tag.icon class="size-10" />
+                            </span>
+                        </li>
+                    ))}
+                </ul>
+                <a
+                    href={link}
+                    rel="noopener noreferrer"
+                    class="block"
+                    target="_blank"
+                >
+                    <img
+                        class="rounded shadow-2xl shadow-black/15 py-3"
+                        src={image}
+                        alt={`Captura de pantalla del proyecto ${image}`}
+                    />
+                </a>
+                <div class="flex py-6 justify-center">
+                    <SocialPill href={github}>Ver en GitHub</SocialPill>
+                </div>
+            </article>
+        ))
+    }
+</div>

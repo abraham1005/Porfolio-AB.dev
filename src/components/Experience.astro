@@ -1,0 +1,36 @@
+---
+import ExperienceItem from "./ExperienceItem.astro";
+
+const EXPERIENCIE = {
+    items: [
+        {
+            date: "IMSS: Junio 2024 - Diciembre 2024",
+            title: "Dirección de Incorporación y Recaudación",
+            description:
+                "Administrador de Bases de Datos y desarrollor de aplicaciones web para la gestión de trámites y servicios en línea. Dominio sólido en bases de datos y lenguajes de programación.",
+            link: "/CV 2024 ABRAHAM HERNANDEZ JIMENEZ.pdf",
+        },
+        {
+            date: "Febrero 2024 - Junio 2024",
+            title: "Desarrollador Python: CarShop",
+            description: `Desarrollo del sistema para la gestión de automoviles en una concesionaria. Diseño y implementacion de la interfaz de usuario para el control de inventario de vehiculos.`
+        },
+        {
+            date: "Abril 2023 - Junio 2023",
+            title: "Servicio de Vitualización",
+            description:
+                "Armado de servidores virtuales, administración de servidores, soporte técnico a usuarios. Mejora en la adaptabiliad del entorno de trabajo.",
+        },
+    ],
+};
+---
+
+<ol class="relative border-s border-gray-200 ml-3">
+    {
+        EXPERIENCIE.items.map((experience) => (
+            <li class="mb-10 ms-4">
+                <ExperienceItem {...experience} />
+            </li>
+        ))
+    }
+</ol>
